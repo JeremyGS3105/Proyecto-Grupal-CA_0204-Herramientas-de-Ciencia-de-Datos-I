@@ -1,0 +1,2 @@
+# Proyecto-Grupal-CA_0204-Herramientas-de-Ciencia-de-Datos-I
+Acá se encuentra el Proyecto Grupal del curso CA-0204 Herramientas de Ciencia de Datos. Elaborado por Jeremy Garcia, Alessandro Umaña y Emily Sánchez.
